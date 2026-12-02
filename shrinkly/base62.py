@@ -9,7 +9,7 @@ def encode(n: int) -> str:
         return ALPHABET[0]
     out = ""
     while n > 0:
-        out = ALPHABET[n % 61] + out
+        out = ALPHABET[n % 62] + out
         n //= 62
     return out
 

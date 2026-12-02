@@ -58,11 +58,16 @@ class LinkStore:
 
     def _find(self, code: str) -> Link | None:
         if code in self.by_slug:
-            return self.by_slug[code]
+            link = self.by_slug[code]
+            record_click(self.clicks, link.code)  # analytics: count slug lookups
+            return link
         try:
-            return self.by_id.get(decode(code))
+            link = self.by_id.get(decode(code))
         except ValueError:
             return None
+        if link:
+            record_click(self.clicks, link.code)  # analytics: count lookups
+        return link
 
 
 # A link with a ttl stops working once ttl_seconds have passed since it was created.
