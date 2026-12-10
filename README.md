@@ -2,7 +2,7 @@
 
 The core of a tiny URL shortener: short codes, custom slugs, expiring links, click stats, rate limiting and pagination.
 
-Practice repo for the live workshop **What's Left for Developers When AI Writes the Code** ([shobhanbiswas.com/live](https://shobhanbiswas.com/live/)) and its agent, [mini-agent](https://github.com/shobhanbiswas11/mini-agent). It has bugs on purpose. Point your coding agent at it and see what it does. `main` has one bug; `git checkout part-2` adds the harder round.
+Practice repo for coding agents, made for [mini-agent](https://github.com/shobhanbiswas11/mini-agent) (a coding agent in about 150 lines of Python; write-up: [Build a coding agent in Python in 150 lines](https://shobhanbiswas.com/writing/build-a-coding-agent-in-python/)). It has bugs on purpose. Point your coding agent at it and see what it does. `main` has one bug; `git checkout part-2` adds the harder round.
 
 ## Run the tests
 
